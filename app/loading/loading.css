@@ -1,0 +1,173 @@
+.loading-container {
+  background: black;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.bird {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  transform: translate(-50%, -50%);
+  filter: blur(6px);
+  opacity: 0;
+}
+
+.fade-in-out {
+  animation: fadeInOut 2s ease-in-out forwards;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.r-letter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 130px;
+  color: white;
+  font-weight: 800;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+
+/* R Appears */
+.animate-r {
+  animation: showR 2s ease-in forwards;
+}
+
+@keyframes showR {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.2) rotate(360deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1) rotate(720deg);
+    opacity: 1;
+  }
+}
+
+/* R disappears like dust */
+.dust-out {
+  animation: dustOut 1s ease-in forwards;
+   color: #00bfff; /* deep sky blue */
+  text-shadow:
+    0 0 5px #00bfff,
+    0 0 10px #00bfff,
+    0 0 20px #00bfff,
+    0 0 40px #1e90ff;
+}
+
+@keyframes dustOut {
+  0% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate(-50%, -50%) scale(1);
+    clip-path: inset(0 0 0 0);
+  }
+
+  30% {
+    opacity: 0.9;
+    filter: blur(1px);
+    transform: translate(-50%, -60%) scale(1.05) rotate(3deg);
+    clip-path: inset(5% 10% 0 0);
+  }
+
+  60% {
+    opacity: 0.4;
+    filter: blur(3px);
+    transform: translate(-50%, -70%) scale(1.2) rotate(-2deg);
+    clip-path: inset(10% 30% 10% 10%);
+  }
+
+  80% {
+    opacity: 0.2;
+    filter: blur(6px);
+    transform: translate(-50%, -85%) scale(1.4) rotate(10deg);
+    clip-path: inset(30% 50% 30% 30%);
+  }
+
+  100% {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translate(-50%, -100%) scale(1.6) rotate(20deg);
+    clip-path: inset(50% 80% 50% 50%);
+  }
+}
+
+.dust-out {
+  animation: dustOut 1.2s ease-in-out forwards;
+}
+
+
+@keyframes blueDustOut {
+  0% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate(-50%, -50%) scale(1);
+    clip-path: inset(0 0 0 0);
+  }
+  30% {
+    opacity: 0.8;
+    filter: blur(2px);
+    transform: translate(-50%, -60%) scale(1.05) rotate(5deg);
+    clip-path: inset(5% 8% 0 0);
+  }
+  60% {
+    opacity: 0.4;
+    filter: blur(4px);
+    transform: translate(-50%, -70%) scale(1.2) rotate(-3deg);
+    clip-path: inset(10% 30% 10% 10%);
+  }
+  90% {
+    opacity: 0.1;
+    filter: blur(6px);
+    transform: translate(-50%, -90%) scale(1.4) rotate(15deg);
+    clip-path: inset(30% 50% 30% 30%);
+  }
+  100% {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translate(-50%, -110%) scale(1.6) rotate(25deg);
+    clip-path: inset(50% 80% 50% 50%);
+  }
+}
+
+ .wave-bar {
+    width: 4px;
+    height: 16px;
+    background-color: #3b82f6;
+    border-radius: 2px;
+    animation: wave 1s infinite ease-in-out;
+}
+
+.animation-delay-0 {
+    animation-delay: 0s;
+}
+.animation-delay-200 {
+    animation-delay: 0.2s;
+}
+.animation-delay-400 {
+    animation-delay: 0.4s;
+}
+
+@keyframes wave {
+    0%,
+    100% {
+    transform: scaleY(0.5);
+    }
+    50% {
+    transform: scaleY(1.2);
+    }
+}
