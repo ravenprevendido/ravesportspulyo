@@ -9,7 +9,7 @@ const projects = [
     title: 'AI Tutor App',
     description: 'An adaptive learning platform powered by AI.',
     fullDescription: 'The AI Tutor App is an intelligent and adaptive learning platform using Gemini API and Supabase. It tailors study paths, tracks student progress, and provides interactive feedback for enhanced user experience.',
-    image: '/Aitutor.png',
+    image: '/AItutor.png',
     techStack: ['Next.js', 'Supabase', 'Tailwind CSS', 'Gemini API'],
   },
   {
